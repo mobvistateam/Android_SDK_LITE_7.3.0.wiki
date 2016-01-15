@@ -1,6 +1,6 @@
 
 ### Mobvista SDK M
-### V7.2.3
+### V7.3.0
 
 The "M" version of MobvistaSDK.
 
