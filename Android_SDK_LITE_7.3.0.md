@@ -20,6 +20,7 @@ The "M" version of MobvistaSDK.
    mobvista_appwall.jar `
    mobvista_common.jar`
    mobvista_native.jar`
+   mobvista_download.jar(非必须)`
 ```
 
 * 2.配置sdk所需相关权限，如下： Under the main manifest tag, add the following permissions:
