@@ -82,7 +82,8 @@ And in application tag, add the following service:'
      MvNativeHandler nativeHandle = new MvNativeHandler(properties, this);
      //如果需要facebookPlacementId作用于当次请求，可以设置如下参数替换全局facebookPlacementId，如果不设置则用初始化的          facebookPlacementId
      Map<String,Object> properties = MvNativeHandler.getNativeProperties("12");
-     properties.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");
+     properties.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");  
+     properties.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//MyTarget ID
      properties.put(MobVistaConstans.PROPERTIES_AD_NUM, 1);//请求广告条数，不设默认为1
      nativeHandle = new MvNativeHandler(properties, this);
 ```
@@ -99,7 +100,8 @@ Sample：
   sdk.init(map, this);
  //STEP2: new nativeController
   Map<String,Object> properties = MvNativeHandler.getNativeProperties("12");
-  properties.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");
+  properties.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");  
+  properties.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");
   nativeHandle = new MvNativeHandler(properties, this);
   nativeHandle.setAdListener(new NativeAdListener() {
 			
