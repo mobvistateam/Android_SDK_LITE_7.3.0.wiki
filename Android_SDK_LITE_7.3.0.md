@@ -16,8 +16,7 @@ The "M" version of MobvistaSDK.
 * 1.导入以下几个jar到项目libs中
 
 ```
-   google-play-services-1.0.1.jar`
-   mobvista_appwall.jar `
+   mobvista_appwall.jar`
    mobvista_common.jar`
    mobvista_native.jar`
    mobvista_download.jar(非必须)`
