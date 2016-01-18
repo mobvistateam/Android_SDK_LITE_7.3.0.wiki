@@ -48,10 +48,11 @@ And in application tag, add the following service:'
           android:screenOrientation="portrait" >
    </activity>
 ```
-* 5.请把mobvista的res文件拷贝到自己的项目中
-## FaceBook聚合功能特殊说明
+* 5.请把mobvista的res文件拷贝到自己的项目中  
+##FaceBook聚合功能特殊说明
 **FaceBook 需要 安卓API版本在 9 或者 9以上**  
-*facebook SDK的下载地址https://developers.facebook.com/docs/android?locale=zh_CN*
+*facebook SDK的下载地址：https://developers.facebook.com/docs/android?locale=zh_CN*  
+*MyTarget SDK的下载地址：*
 
 ## SDK的初始化
 * 1.建议开发者在Application中初始化sdk，即调用
@@ -68,7 +69,8 @@ And in application tag, add the following service:'
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
     Map<String,Object> preloadMap = new HashMap<String,Object>();
     preloadMap.put(MobVistaConstans.PROPERTIES_LAYOUT_TYPE, MobVistaConstans.LAYOUT_NATIVE);//广告样式
-    preloadMap.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");//fbid
+    preloadMap.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");//fbid  
+    preloadMap.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//MyTarget id
     preloadMap.put(MobVistaConstans.PROPERTIES_UNIT_ID, "12");//unit
     preloadMap.put(MobVistaConstans.PROPERTIES_AD_NUM, 2);//请求条数，不设默认为1
     sdk.preload(preloadMap);
