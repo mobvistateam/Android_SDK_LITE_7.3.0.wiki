@@ -52,7 +52,7 @@ And in application tag, add the following service:'
 ##FaceBook聚合功能特殊说明
 **FaceBook 需要 安卓API版本在 9 或者 9以上**  
 *facebook SDK的下载地址：https://developers.facebook.com/docs/android?locale=zh_CN*  
-*MyTarget SDK的下载地址：*
+*MyTarget SDK的下载地址：https://target.my.com/partners/help/sdk/download/*
 
 ## SDK的初始化
 * 1.建议开发者在Application中初始化sdk，即调用
