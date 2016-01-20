@@ -92,7 +92,7 @@ nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));
 nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1));  
 数字1是ad_num，开发者可以自定义  
 MobVistaConstans.TEMPLATE_BIG_IMG表示大图模板，MobVistaConstans.TEMPLATE_MULTIPLE_IMG表示多图模板；   
-该参数表示该广告位支持的类型，如果广告位支持以上两种的话，可以通过NativeAdListener的onAdLoaded(List<Campaign> campaigns, int template)中的temlate参数来确定模板类型  
+该参数表示该广告位支持的类型，可以同时使用。如果广告位支持两种模板的话，可以通过NativeAdListener的onAdLoaded(List<Campaign> campaigns, int template)中的temlate参数来判断返回的模板类型  
 4.添加回调，通过MvNativeHandler.setAdListener(NativeAdListener)和MvNativeHandler.setTrackingListener(NativeTrackingListener)设置请求回调
 5.通过MvNativeHandler的load方法加载数据   
 6. 通过registerView(View view)注册广告显示的view到sdk，后续会在这个view点击的时候直接跳转广告展示  
