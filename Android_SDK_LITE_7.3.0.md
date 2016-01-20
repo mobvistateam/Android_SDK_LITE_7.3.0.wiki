@@ -115,9 +115,9 @@ Sample：
 			
 			@Override
 			public void onAdLoaded(List<Campaign> campaigns,int template) {
-                                if(template == MobVistaConstans.TEMPLATE_BIG_IMG){
-                                    //大图模板
-                                   }
+                if(template == MobVistaConstans.TEMPLATE_BIG_IMG){
+                      //大图模板
+                 }
 				Log.e("", "onAdLoaded");
 			}
 			
