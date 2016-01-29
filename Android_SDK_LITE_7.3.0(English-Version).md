@@ -29,7 +29,7 @@ The "M" version of MobvistaSDK.
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 ```
-* 3.And in application tag, add the following service:'
+* 3.And in application tag, add the following service:
 ```xml
     <!-- MobvistaSDK *begin* -->
     <service android:name="com.mobvista.msdk.shell.MVService" >
@@ -49,9 +49,9 @@ The "M" version of MobvistaSDK.
 ```
 * 5. Please copy the res assets of mobvista to your project
 
-## Notes for Facebook Audience Network SDK Integration
+## Notes For Third Party SDK Integration
 
-**The Android API version shoule be 9 or above**  
+**The Android API version shoule be 9 or above to use Facebook SDK**  
 *Get FaceBook SDK:https://developers.facebook.com/docs/android?locale=zh_CN*  
 *Get MyTarget SDK:https://target.my.com/partners/help/sdk/download/*
 
@@ -92,7 +92,7 @@ The "M" version of MobvistaSDK.
 `nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1))`;
 `nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1))`;  
 the number`1` is `ad_num`，which can be customized  
-`MobVistaConstans.TEMPLATE_BIG_IMG` is template with big image(1200*627)，`MobVistaConstans.TEMPLATE_MULTIPLE_IMG` is template with multi icons(icons of ads) at a time；
+`MobVistaConstans.TEMPLATE_BIG_IMG` is template with big image(1200*627)，`MobVistaConstans.TEMPLATE_MULTIPLE_IMG` is template with multi icons(icons of ads)；
 This parameter shows the capability of the ad unit and ad unit can support both templates.You can use the parameter `template`in `NativeAdListener``onAdLoaded(List<Campaign> campaigns, int template)` to know which template has been chosen if you support both of the templates.  
 4. Adding callback through `MvNativeHandler.setAdListener(NativeAdListener)`and `MvNativeHandler.setTrackingListener(NativeTrackingListener)`
 5. Use `load` method of `MvNativeHandler` to load data 
@@ -240,7 +240,7 @@ Layout xml
 
 </RelativeLayout>
 ```
-Code for integration
+Code For Integration
 
 ```java
        Map<String,Object> properties = MvWallHandler.getWallProperties("24");
@@ -283,7 +283,7 @@ Code for integration
 ```
 
 ## Obfuscation
-Highly recommended 
+Highly Recommended 
 
 ```
 -keepattributes Signature 
