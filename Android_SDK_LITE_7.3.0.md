@@ -77,7 +77,7 @@ And in application tag, add the following service:'
 ```
 ###加载
 1.确保sdk已经初始化   
-2.初始化
+2.初始化 MvNativeHandler
 ```java
      MvNativeHandler nativeHandle = new MvNativeHandler(properties, this);
      //如果需要facebookPlacementId作用于当次请求，可以设置如下参数替换全局facebookPlacementId，如果不设置则用初始化的          facebookPlacementId
