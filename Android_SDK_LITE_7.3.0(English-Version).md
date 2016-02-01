@@ -78,7 +78,7 @@ The "M" version of MobvistaSDK.
 ```
 ###Loading
 1. Make sure the SDK has already been initialized   
-2. Initialization
+2. Initialization MvNativeHandler 
 ```java
      MvNativeHandler nativeHandle = new MvNativeHandler(properties, this);
      //If facebookPlacementId is needed for current ad request,use the parameter below instead of the global parameter"facebookPlacementId";If not, use the initialized "facebookPlacementId"
