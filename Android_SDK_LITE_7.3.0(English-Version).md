@@ -52,8 +52,8 @@ The "M" version of MobvistaSDK.
 ## Notes For Third Party SDK Integration
 
 **The Android API version shoule be 9 or above to use Facebook SDK**  
-*Get FaceBook SDK:https://developers.facebook.com/docs/android?locale=zh_CN*  
-*Get MyTarget SDK:https://target.my.com/partners/help/sdk/download/*
+*[Get FaceBook SDK](https://developers.facebook.com/docs/android?locale=zh_CN)*  
+*[Get MyTarget SDK](https://target.my.com/partners/help/sdk/download)*
 
 ## SDK Initialization
 * Initialize SDK in Application is highly recommended:
