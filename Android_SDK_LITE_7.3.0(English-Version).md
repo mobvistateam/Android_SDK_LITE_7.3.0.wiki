@@ -180,7 +180,7 @@ nativeHandle.registerView(btn2click,campaign);
 ```
 
 ## Appwall Integration
-### Pre-load, which can be called in previous activities, will get the ads data ahead of time，thus the loading of ads will be fast.
+### Pre-load, which can be called in previous activities, will get the ads data ahead of time,thus the loading of ads will be fast.
 ```java
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
     Map<String,Object> preloadMap = new HashMap<String,Object>();
