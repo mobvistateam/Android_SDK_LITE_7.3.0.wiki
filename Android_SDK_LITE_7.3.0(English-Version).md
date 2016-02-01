@@ -180,7 +180,7 @@ nativeHandle.registerView(btn2click,campaign);
 ```
 
 ## Appwall Integration
-### Pre-load, which can be called in previous activities, will get the ads data ahead of time,thus the loading of ads will be fast.
+### Pre-load, which can be called in previous activities, will get the ads data ahead of time, thus the loading of ads will be fast.
 ```java
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
     Map<String,Object> preloadMap = new HashMap<String,Object>();
@@ -191,7 +191,7 @@ nativeHandle.registerView(btn2click,campaign);
 ###Loading
 1. Make sure the SDK has already been initialized   
 2. Initializting entrance image of AppWall
-2. 1 Get the entrance image online,you should send a viewGroup to show the entrance
+2. 1 Get the entrance image online, you should send a viewGroup to show the entrance
 ```java
        Map<String,Object> properties = MvWallHandler.getWallProperties("24");
        mvHandler = new MvWallHandler(properties, this, viewGroup);
