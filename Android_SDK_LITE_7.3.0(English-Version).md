@@ -95,9 +95,9 @@ the number`1` is `ad_num`，which can be customized
 `MobVistaConstans.TEMPLATE_BIG_IMG` is template with big image(1200*627)，`MobVistaConstans.TEMPLATE_MULTIPLE_IMG` is template with multi icons(icons of ads)；
 This parameter shows the capability of the ad unit and ad unit can support both templates.You can use the parameter `template`in `NativeAdListener``onAdLoaded(List<Campaign> campaigns, int template)` to know which template has been chosen if you support both of the templates.  
 4. Adding callback through `MvNativeHandler.setAdListener(NativeAdListener)`and `MvNativeHandler.setTrackingListener(NativeTrackingListener)`
-5. Use `load` method of `MvNativeHandler` to load data 
+5. Call `load` method of `MvNativeHandler` to load data 
 6. Sign up the ad view to SDK through `registerView(View view)` and the ad will show when the view been clicked  
-7. With `ondestroy` method of the Activity,use `release()` method of `MvNativeHandler`to release `MvNativeHandler`
+7. With `ondestroy` method of the Activity,call `release()` method of `MvNativeHandler`to release `MvNativeHandler`
     
 Sample：
 ```java
