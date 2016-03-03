@@ -19,7 +19,8 @@ The "M" version of MobvistaSDK.
 ```
    mobvista_appwall.jar`
    mobvista_common.jar`
-   mobvista_native.jar`
+   mobvista_native.jar`  
+   mobvista_native_ex.jar(轮播控件)`
    mobvista_download.jar(非必须)`
 ```
 
@@ -156,8 +157,13 @@ Sample：
                                //轮播控件
                                MVNativeRollView.setData(list,context,"unitId",new MVNativewRollViewGetView(){
                                @Override
-				public View getView(Frame frame, int position) {
-                                
+				public View getView(Frame frame, int position) {  
+                                RelativeLayout view = (RelativeLayout) LayoutInflater
+											.from(NativeActivity.this).inflate(
+													R.layout.rolling_bigpic,
+													null);
+                                //在该方法内构建每一帧的view，并返回  
+                                return view;
                                 }
                             })
                         }
