@@ -11,6 +11,18 @@ The "M" version of MobvistaSDK.
 * 3.取消动态加载,适配低端机,超快的加载速度
 * 4.文件下载部分单独成jar，减小必须加入部分的体积（download.jar不是必须的加入的。在广告中有下载apk的时候，没有该jar也可以下载完成，如果有该jar的时候，用户体验会更好）
 
+##开发者注意事项
+###native
+* 1.调用load与registerview的时机：避免多次load但没有registerview的情况产生(目的是算法推荐出的优质广告尽可能地被展示)
+* 2.调用preload方法的场景：一般建议在对广告加载要求快的广告位都需要调用preload
+* 3.调用preload与load的时机：一般建议在广告展示的前一个页面调用preload，或者在load的回调方法里调用preload,目的是load时保证之前的预加载数据已经返回，提高广告加载展示速度
+* 4.facebook广告UI细节：需要加adChoices标识(参考：https://developers.facebook.com/docs/audience-network/guidelines/native-ads)
+* 5.native广告描述：有描述过长的情况，开发者可根据自己设计的UI做适当截断
+* 6.native广告的可点区域：建议尽可能让整个广告展示区域可点(目的是用户更容易点击)
+* 7.如果开发者有自己的广告处理逻辑，如load的时机有时间间隔，或有自己的服务端配置，希望开发者能提前告知
+
+###appwall
+* 1.preload的时机：建议不要仅在第一次app启动时做，墙的preload在app生命周期内应该多次触发
 
 ##接入前的准备
 
