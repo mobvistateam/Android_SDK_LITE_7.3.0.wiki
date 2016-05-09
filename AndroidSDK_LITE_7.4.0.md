@@ -98,7 +98,7 @@ And in application tag, add the following service:'
     list.add(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1));//支持多图模板，每次获取1条
     String nativeInfo =  MvNativeHandler.getTemplateString(list);//将native_info参数传入
     preloadMap.put(MobVistaConstans.NATIVE_INFO, nativeInfo);
-    //请求广告category,一共有2种分类：game和app
+    //请求广告category,一共有2种分类：game和app,不是必传项
     preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
 				MobVistaConstans.API_REUQEST_CATEGORY_APP);
   //preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
@@ -146,7 +146,7 @@ Sample：
   properties.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//如果集成有mytarget，请添加mytarget的unitId
   properties.put(MobVistaConstans.PROPERTIES_AD_FRAME_NUM, 3);//轮播的帧数
   properties.put(MobVistaConstans.PREIMAGE,true);//设置为true为预加载图片
-  //请求广告category,一共有2种分类：game和app
+  //请求广告category,一共有2种分类：game和app,不是必传项
   preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
 				MobVistaConstans.API_REUQEST_CATEGORY_APP);
  //preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
