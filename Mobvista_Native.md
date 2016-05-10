@@ -14,7 +14,7 @@
 *MyTarget SDK的下载地址：https://target.my.com/partners/help/sdk/download/*
 
 ## Native数据接口接入方法
-###预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告，如果你不打算集成第三方SDK，你可以不用添加第三方的UNITID,例如：你不打算集成Admob广告，你可以不用添加ID_ADMOB_UNITID
+**预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告，如果你不打算集成第三方SDK，你可以不用添加第三方的UNITID,例如：你不打算集成Admob广告，你可以不用添加ID_ADMOB_UNITID**
 ```java
 public void preload(){
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
