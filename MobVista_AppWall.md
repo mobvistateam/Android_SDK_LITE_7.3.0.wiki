@@ -92,11 +92,42 @@
 ###自定义墙内logo和title背景，开发者可传入bitmap来自定义墙内标题logo和背景
 ```java
        Map<String,Object> properties = MvWallHandler.getWallProperties("24");
-       //customer title and logo
-       Bitmap bitmap = BitmapFactory.decodeResource(getResources(), R.drawable.ic_launcher);
-       properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_LOGO, bitmap);
-       Bitmap titleBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.customer_bg);
-       properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_BACKGROUND, titleBitmap);
+       	// 设置墙 Title Logo
+	Bitmap customLogo = BitmapFactory.decodeResource(getResources(),
+				R.drawable.ic_launcher);
+	properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_LOGO, customLogo);
+	// 设置墙 Title 背景图片
+	Bitmap customTitleBg = BitmapFactory.decodeResource(getResources(),
+				R.drawable.customer_bg);
+	properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_BACKGROUND,
+				customTitleBg);
+	// 设置墙的主背景颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_MAIN_BACKGROUND_ID,
+				R.color.main_background);
+
+	// 设置墙Tab的背景颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_TAB_BACKGROUND_ID,
+				R.color.main_background);
+
+	// 设置墙Tab指示器的颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_TAB_INDICATE_LINE_BACKGROUND_ID,
+				R.color.main_background);
+
+	// 设置墙广告CTA Button样式
+	properties.put(MobVistaConstans.PROPERTIES_WALL_BUTTON_BACKGROUND_ID,
+				R.drawable.mobvista_shape_btn);
+	// 设置墙Loadding对话框样式
+	properties.put(MobVistaConstans.PROPERTIES_WALL_LOAD_ID,
+				R.layout.mobvista_wall_click_loading1);
+	// 设置墙界面沉浸式状态栏颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_STATUS_COLOR,
+				R.color.mobvista_green);
+	// 设置墙界面导航栏颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_NAVIGATION_COLOR,
+				R.color.mobvista_green);
+	// 设置墙 Title 背景颜色
+	properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_BACKGROUND_COLOR,
+				R.color.mobvista_green);
        mvHandler = new MvWallHandler(properties, this, nat);
        mvHandler.load();
 ```
