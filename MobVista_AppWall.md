@@ -91,7 +91,7 @@
 ```
 ###自定义墙内logo和title背景，开发者可传入bitmap来自定义墙内标题logo和背景
 ```java
-       Map<String,Object> properties = MvWallHandler.getWallProperties("24");
+     Map<String,Object> properties = MvWallHandler.getWallProperties("24");
        	// 设置墙 Title Logo
 	Bitmap customLogo = BitmapFactory.decodeResource(getResources(),
 				R.drawable.ic_launcher);
@@ -128,6 +128,6 @@
 	// 设置墙 Title 背景颜色
 	properties.put(MobVistaConstans.PROPERTIES_WALL_TITLE_BACKGROUND_COLOR,
 				R.color.mobvista_green);
-       mvHandler = new MvWallHandler(properties, this, nat);
-       mvHandler.load();
+    mvHandler = new MvWallHandler(properties, this, nat);
+    mvHandler.load();
 ```
