@@ -124,6 +124,52 @@ nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1)
 数字1是ad_num，开发者可以自定义  
 MobVistaConstans.TEMPLATE_BIG_IMG表示大图模板，MobVistaConstans.TEMPLATE_MULTIPLE_IMG表示多图模板；   
 该参数表示该广告位支持的类型，可以同时使用。如果广告位支持两种模板的话，可以通过NativeAdListener的onAdLoaded(List<Campaign> campaigns, int template)中的temlate参数来判断返回的模板类型  
+多模板是在native广告的一种子形式，是基于native完成的。  
+所以多模板和native的大部分是一样的。只有以下几个地方需要变动（具体实现可参考的demo中的NativeMultemplateActivity类）：  
+3.1、在preload的时候，多模板要添加native_info参数，具体写法如下：
+   ```java  
+ List<Template> list = new ArrayList<Template>();
+		//支持大图模板，请求一条大图广告（只支持1条）
+		list.add(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));
+		//支持多图模板，请求3条多图。（支持1-10条）
+		list.add(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 3));
+		preloadMap.put(MobVistaConstans.NATIVE_INFO,
+				MvNativeHandler.getTemplateString(list));
+   ```  
+ 3.2、在load的时候，有两个地方需要修改：  
+（1）、请求前也需要添加native_info参数，写法如下：  
+ ```java  
+         //支持大图模板，请求一条大图广告（只支持1条）
+		nativeHandle.addTemplate(new Template(
+				MobVistaConstans.TEMPLATE_BIG_IMG, 1));
+		//支持多图模板，请求3条多图。（支持1-10条）
+		nativeHandle.addTemplate(new Template(
+				MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 3));  
+```    
+（2）、在onAdLoaded这个回调方法中需要改成如下结构  
+```java
+        if (campaigns != null && campaigns.size() > 0) {
+	    campaign = campaigns.get(0);
+					
+		if (campaign.getType() == MobVistaConstans.AD_TYPE_ADMOB){//是admob类型
+			//在这里处理admob相关的	
+		} else if (campaign.getType() == 7) {//是mytarget类型的广 告
+			//在这里处理mytarget相关的
+		} else {//是api或者是FB广告
+			//针对大图模板做处理
+			if (template == MobVistaConstans.TEMPLATE_BIG_IMG) {
+				//如果需要使用FB的控件，在这里需要判断                        
+                              if(campaign.getType() == 
+                                 MobVistaConstans.AD_TYPE_FACEBOOK){
+                                 //使用FB的控件，显示FB的广告   
+                                 }	
+                             }
+			//针对多图模板做处理
+			if (template == MobVistaConstans.TEMPLATE_MULTIPLE_IMG) {
+                               }			
+				}
+			}  
+```  
 4.添加回调，通过MvNativeHandler.setAdListener(NativeAdListener)和MvNativeHandler.setTrackingListener(NativeTrackingListener)设置请求回调
 5.通过MvNativeHandler的load方法加载数据   
 6. 通过registerView(View view)注册广告显示的view到sdk，后续会在这个view点击的时候直接跳转广告展示  
